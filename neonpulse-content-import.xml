@@ -1,0 +1,251 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!-- 
+  NeonPulse Child Theme — WordPress Import File
+  ================================================
+  Import via: WordPress Admin → Tools → Import → WordPress
+  This file creates:
+    • 2 blog posts (Technology / AI)
+    • About page  (assign "About Page" template after import)
+    • Contact page (assign "Contact Page" template after import)
+-->
+<rss version="2.0"
+	xmlns:excerpt="http://wordpress.org/export/1.2/excerpt/"
+	xmlns:content="http://purl.org/rss/1.0/modules/content/"
+	xmlns:wfw="http://wellformedweb.org/CommentAPI/"
+	xmlns:dc="http://purl.org/dc/elements/1.1/"
+	xmlns:wp="http://wordpress.org/export/1.2/"
+>
+
+<channel>
+	<title>NeonPulse</title>
+	<link>http://localhost</link>
+	<description>Exploring the frontiers of AI and technology</description>
+	<pubDate>Fri, 06 Mar 2026 12:00:00 +0000</pubDate>
+	<language>en-US</language>
+	<wp:wxr_version>1.2</wp:wxr_version>
+	<wp:base_site_url>http://localhost</wp:base_site_url>
+	<wp:base_blog_url>http://localhost</wp:base_blog_url>
+
+	<!-- ── Category ──────────────────────────────────────────────── -->
+	<wp:category>
+		<wp:term_id>10</wp:term_id>
+		<wp:category_nicename>artificial-intelligence</wp:category_nicename>
+		<wp:category_parent></wp:category_parent>
+		<wp:cat_name><![CDATA[Artificial Intelligence]]></wp:cat_name>
+	</wp:category>
+	<wp:category>
+		<wp:term_id>11</wp:term_id>
+		<wp:category_nicename>tech-news</wp:category_nicename>
+		<wp:category_parent></wp:category_parent>
+		<wp:cat_name><![CDATA[Tech News]]></wp:cat_name>
+	</wp:category>
+
+	<!-- ════════════════════════════════════════════════════════════
+	     POST 1 — The Rise of Reasoning Models
+	     ════════════════════════════════════════════════════════════ -->
+	<item>
+		<title>The Rise of Reasoning Models: How AI Learned to Think Step by Step</title>
+		<link>http://localhost/?p=1</link>
+		<pubDate>Fri, 06 Mar 2026 08:00:00 +0000</pubDate>
+		<dc:creator><![CDATA[admin]]></dc:creator>
+		<category domain="category" nicename="artificial-intelligence"><![CDATA[Artificial Intelligence]]></category>
+		<guid isPermaLink="false">http://localhost/?p=1</guid>
+		<description></description>
+		<content:encoded><![CDATA[
+<p>For most of AI's modern history, large language models operated like very fast pattern-matchers: given a prompt, they produced the statistically likely next tokens with impressive fluency but shaky logic. That changed dramatically with the emergence of <strong>reasoning models</strong> — systems trained to "think out loud" before committing to an answer.</p>
+
+<figure class="wp-block-image size-large">
+<img src="https://images.unsplash.com/photo-1677442135703-1787eea5ce01?w=1200&q=80" alt="Abstract visualization of neural network connections representing AI reasoning pathways" width="1200" height="630" />
+<figcaption>Neural pathways — a visual metaphor for chain-of-thought reasoning in modern AI systems.</figcaption>
+</figure>
+
+<h2>What Makes a Reasoning Model Different?</h2>
+<p>Traditional language models are trained to predict text. Reasoning models are fine-tuned — often with reinforcement learning from human or AI feedback — to generate explicit <em>chains of thought</em> before arriving at a conclusion. This inner monologue lets the model decompose complex problems, catch its own mistakes, and produce more reliable answers.</p>
+
+<p>The technique, popularized by Google DeepMind researchers under the label <strong>"chain-of-thought prompting"</strong>, was originally a trick you could apply to any language model. Newer systems like OpenAI's o-series and Google's Gemini "thinking" mode bake this process directly into training, producing models that instinctively reason before responding.</p>
+
+<h2>Why It Matters for Real Applications</h2>
+<p>The practical implications are significant. Areas that once stumped large language models — multi-step math, formal logic, long-horizon coding tasks, and scientific reasoning — now fall within reach of well-trained reasoning models. Benchmarks that sat as hard problems for years have been cracked in months.</p>
+
+<blockquote>
+<p>"The shift from completion to reasoning is as important to AI capability as the original transformer breakthrough was to language understanding."</p>
+</blockquote>
+
+<p>For software engineers, this means AI assistants that can plan a refactor, not just autocomplete a line. For researchers, it means an AI collaborator that can evaluate its own hypotheses. For students, it means a tutor that can explain <em>why</em> an approach is wrong, not just provide the right answer.</p>
+
+<h2>The Tradeoffs: Speed, Cost, and Verbosity</h2>
+<p>Nothing comes for free. Reasoning models are significantly slower and more expensive to run than their non-reasoning counterparts. The internal chain-of-thought can span thousands of tokens, burning compute and adding latency. For conversational applications or tasks where a quick approximate answer is fine, a lighter model often wins.</p>
+
+<p>There's also the question of <em>faithfulness</em> — does the published chain of thought actually represent how the model reached its conclusion, or is it post-hoc rationalization? Research suggests it's somewhere in between, which raises important questions for interpretability and trust.</p>
+
+<h2>What Comes Next</h2>
+<p>The field is moving toward models that can decide <em>when</em> to reason carefully and when to answer quickly — adaptive compute allocation based on problem difficulty. Combine that with tool use (web search, code execution, API calls) and you have systems capable of genuinely complex, multi-step autonomous work.</p>
+
+<p>The era of reasoning models is here. The question is no longer whether AI can think step by step — it's how far that thinking can take us.</p>
+
+<p><a href="<?php echo esc_url( home_url( '/blog' ) ); ?>" class="btn btn-outline">← Back to all posts</a></p>
+		]]></content:encoded>
+		<excerpt:encoded><![CDATA[Reasoning models mark a fundamental shift in how AI systems tackle complex problems. Instead of jumping straight to an answer, they think step by step — and the results are reshaping what's possible.]]></excerpt:encoded>
+		<wp:post_id>1</wp:post_id>
+		<wp:post_date>2026-03-06 08:00:00</wp:post_date>
+		<wp:post_date_gmt>2026-03-06 08:00:00</wp:post_date_gmt>
+		<wp:post_modified>2026-03-06 08:00:00</wp:post_modified>
+		<wp:post_modified_gmt>2026-03-06 08:00:00</wp:post_modified_gmt>
+		<wp:comment_status>open</wp:comment_status>
+		<wp:ping_status>open</wp:ping_status>
+		<wp:post_name>rise-of-reasoning-models</wp:post_name>
+		<wp:status>publish</wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type>post</wp:post_type>
+		<wp:post_password></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+	</item>
+
+	<!-- ════════════════════════════════════════════════════════════
+	     POST 2 — Multimodal AI
+	     ════════════════════════════════════════════════════════════ -->
+	<item>
+		<title>Beyond Text: How Multimodal AI Is Changing the Way We Build Products</title>
+		<link>http://localhost/?p=2</link>
+		<pubDate>Mon, 02 Mar 2026 09:00:00 +0000</pubDate>
+		<dc:creator><![CDATA[admin]]></dc:creator>
+		<category domain="category" nicename="artificial-intelligence"><![CDATA[Artificial Intelligence]]></category>
+		<category domain="category" nicename="tech-news"><![CDATA[Tech News]]></category>
+		<guid isPermaLink="false">http://localhost/?p=2</guid>
+		<description></description>
+		<content:encoded><![CDATA[
+<p>The first wave of generative AI was a text revolution. Models like GPT-3 and Claude 1 could write, summarize, translate, and code. Impressive — but human experience is richer than prose. We communicate through images, audio, video, and gesture. <strong>Multimodal AI</strong> is the field's attempt to close that gap, and it's moving faster than most product teams realize.</p>
+
+<figure class="wp-block-image size-large">
+<img src="https://images.unsplash.com/photo-1620712943543-bcc4688e7485?w=1200&q=80" alt="Robot hand reaching toward a glowing digital interface symbolizing human-AI interaction across modalities" width="1200" height="630" />
+<figcaption>Human-AI interaction is expanding beyond the keyboard — touch, vision, and voice are converging.</figcaption>
+</figure>
+
+<h2>What "Multimodal" Actually Means</h2>
+<p>A multimodal model can process and generate content across more than one type of data — typically some combination of text, images, audio, and video. Early multimodal systems could accept an image and answer questions about it. Today's frontier models can simultaneously ingest a PDF, a screenshot, a voice memo, and a live camera feed, then respond with text, code, or synthesized speech.</p>
+
+<p>This isn't just a feature addition — it changes the fundamental interaction model. Instead of translating your problem into words, you can show the model your problem. A broken circuit board. A confusing spreadsheet. A reference design you want to iterate on.</p>
+
+<h2>The Product Design Implications</h2>
+<p>For builders, multimodal capability unlocks use cases that were architecturally impossible with text-only models:</p>
+
+<ul>
+<li><strong>Visual QA on proprietary documents</strong> — PDFs, scanned forms, technical diagrams, and presentations can now be queried directly without OCR pipelines.</li>
+<li><strong>Automated quality control</strong> — manufacturing inspection systems using vision models to flag defects at scale, with natural-language explanations of failures.</li>
+<li><strong>Accessible interfaces</strong> — users who struggle with text-first UIs can speak, sketch, or point instead, with AI bridging the modality gap.</li>
+<li><strong>Design and creative tools</strong> — image-to-image, sketch-to-product, and style-transfer workflows integrated directly into professional creative software.</li>
+</ul>
+
+<h2>The Challenges Builders Face</h2>
+<p>Multimodal systems introduce new engineering complexity. Latency spikes when processing high-resolution images or audio. Context windows fill faster. Evaluation is harder — how do you measure whether a model <em>correctly understood</em> an ambiguous diagram?</p>
+
+<p>There's also a gap between benchmark performance and production reliability. Models that ace academic vision tests can still hallucinate confidently about real-world images, misread handwriting, or fail on domain-specific visual vocabularies (medical imaging, engineering drawings, satellite data) where training data is sparse.</p>
+
+<h2>The Emerging Stack</h2>
+<p>The tooling is maturing rapidly. Vision-language models (VLMs) like GPT-4o, Gemini 2.0 Flash, and Claude's vision capabilities sit at the top of the stack. Below them, purpose-built embedding models handle retrieval across image and text corpora. Audio models handle speech-to-text and text-to-speech. The orchestration layer — deciding which modality to invoke when — is becoming a competitive differentiator for AI-native product teams.</p>
+
+<blockquote>
+<p>"The best multimodal products aren't the ones that support every modality — they're the ones that choose the right modality for each moment in the user journey."</p>
+</blockquote>
+
+<h2>Where We're Headed</h2>
+<p>Native video understanding at the frame level, real-time voice conversations with emotional awareness, and spatial computing integration (AR/VR) are the near-term frontiers. The companies building on top of these capabilities today are laying the foundations for interfaces that won't look like anything we currently call "software."</p>
+
+<p>Text got us here. Multimodal will take us somewhere entirely new.</p>
+
+<p><a href="<?php echo esc_url( home_url( '/blog' ) ); ?>" class="btn btn-outline">← Back to all posts</a></p>
+		]]></content:encoded>
+		<excerpt:encoded><![CDATA[Multimodal AI lets machines see, hear, and speak — not just read. Here's how that capability is changing product design, engineering workflows, and the interfaces we'll use tomorrow.]]></excerpt:encoded>
+		<wp:post_id>2</wp:post_id>
+		<wp:post_date>2026-03-02 09:00:00</wp:post_date>
+		<wp:post_date_gmt>2026-03-02 09:00:00</wp:post_date_gmt>
+		<wp:post_modified>2026-03-02 09:00:00</wp:post_modified>
+		<wp:post_modified_gmt>2026-03-02 09:00:00</wp:post_modified_gmt>
+		<wp:comment_status>open</wp:comment_status>
+		<wp:ping_status>open</wp:ping_status>
+		<wp:post_name>multimodal-ai-product-design</wp:post_name>
+		<wp:status>publish</wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type>post</wp:post_type>
+		<wp:post_password></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+	</item>
+
+	<!-- ════════════════════════════════════════════════════════════
+	     ABOUT PAGE
+	     ════════════════════════════════════════════════════════════ -->
+	<item>
+		<title>About</title>
+		<link>http://localhost/about</link>
+		<pubDate>Fri, 06 Mar 2026 07:00:00 +0000</pubDate>
+		<dc:creator><![CDATA[admin]]></dc:creator>
+		<guid isPermaLink="false">http://localhost/?page_id=10</guid>
+		<description></description>
+		<content:encoded><![CDATA[
+<p>NeonPulse is an independent technology publication focused on artificial intelligence, machine learning, and the societal implications of emerging technology. We believe that great technology journalism should be rigorous, accessible, and honest about what we don't know.</p>
+
+<p>Founded in 2024, we started as a newsletter and grew into a full editorial operation with contributors across North America and Europe. Our readers include engineers, researchers, product managers, investors, and curious non-technical people who want to understand the forces shaping the digital world.</p>
+
+<h2>What We Cover</h2>
+<p>We focus on the intersection of AI research and real-world application: how foundational models get turned into products, how regulation is evolving, and what the human experience of increasingly capable AI actually feels like.</p>
+
+<h2>Editorial Standards</h2>
+<p>We don't accept sponsored content. We don't let advertisers influence coverage. When we get something wrong, we correct it prominently and immediately. Our sources are cited, our methodology is explained, and our conflicts of interest are disclosed.</p>
+		]]></content:encoded>
+		<excerpt:encoded><![CDATA[NeonPulse is an independent AI and technology publication. Rigorous. Honest. Accessible.]]></excerpt:encoded>
+		<wp:post_id>10</wp:post_id>
+		<wp:post_date>2026-03-06 07:00:00</wp:post_date>
+		<wp:post_date_gmt>2026-03-06 07:00:00</wp:post_date_gmt>
+		<wp:post_modified>2026-03-06 07:00:00</wp:post_modified>
+		<wp:post_modified_gmt>2026-03-06 07:00:00</wp:post_modified_gmt>
+		<wp:comment_status>closed</wp:comment_status>
+		<wp:ping_status>closed</wp:ping_status>
+		<wp:post_name>about</wp:post_name>
+		<wp:status>publish</wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>1</wp:menu_order>
+		<wp:post_type>page</wp:post_type>
+		<wp:post_password></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<wp:postmeta>
+			<wp:meta_key>_wp_page_template</wp:meta_key>
+			<wp:meta_value>page-templates/page-about.php</wp:meta_value>
+		</wp:postmeta>
+	</item>
+
+	<!-- ════════════════════════════════════════════════════════════
+	     CONTACT PAGE
+	     ════════════════════════════════════════════════════════════ -->
+	<item>
+		<title>Contact</title>
+		<link>http://localhost/contact</link>
+		<pubDate>Fri, 06 Mar 2026 07:00:00 +0000</pubDate>
+		<dc:creator><![CDATA[admin]]></dc:creator>
+		<guid isPermaLink="false">http://localhost/?page_id=11</guid>
+		<description></description>
+		<content:encoded><![CDATA[<p>We'd love to hear from you.</p>]]></content:encoded>
+		<excerpt:encoded><![CDATA[Get in touch with the NeonPulse team.]]></excerpt:encoded>
+		<wp:post_id>11</wp:post_id>
+		<wp:post_date>2026-03-06 07:00:00</wp:post_date>
+		<wp:post_date_gmt>2026-03-06 07:00:00</wp:post_date_gmt>
+		<wp:post_modified>2026-03-06 07:00:00</wp:post_modified>
+		<wp:post_modified_gmt>2026-03-06 07:00:00</wp:post_modified_gmt>
+		<wp:comment_status>closed</wp:comment_status>
+		<wp:ping_status>closed</wp:ping_status>
+		<wp:post_name>contact</wp:post_name>
+		<wp:status>publish</wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>2</wp:menu_order>
+		<wp:post_type>page</wp:post_type>
+		<wp:post_password></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<wp:postmeta>
+			<wp:meta_key>_wp_page_template</wp:meta_key>
+			<wp:meta_value>page-templates/page-contact.php</wp:meta_value>
+		</wp:postmeta>
+	</item>
+
+</channel>
+</rss>
